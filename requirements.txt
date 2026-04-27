@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+seaborn
+matplotlib
+google-genai
+openpyxl
+scipy
+python-docx
+python-dotenv
+plotly
+kaleido
